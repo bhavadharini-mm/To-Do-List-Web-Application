@@ -1,20 +1,41 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# To-Do List – Task Management Web Application
 
-# Run and deploy your AI Studio app
+A productivity-focused task management application designed to help users organize daily activities, track progress, and manage tasks efficiently.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/ee2b8dc3-b010-42b3-8595-475cb1f5ca66
+[Try the To-Do List Application](https://to-do-list-3693.ai.studio)
 
-## Run Locally
+## ✨ Key Features
 
-**Prerequisites:**  Node.js
+- **Task Management:** Create, edit, and delete tasks.
+- **Task Priorities:** Organize tasks by Low, Medium, and High priority.
+- **Categories:** Group tasks into Personal, Work, Health, Finance, and Other.
+- **Task Filters:** View All, Active, and Completed tasks.
+- **Search:** Find tasks using the search feature.
+- **Sorting:** Organize tasks by creation date, due date, and priority.
+- **Due Dates:** Set deadlines for tasks.
+- **Dashboard Statistics:** View total, completed, and pending tasks.
+- **Dark & Light Mode:** Switch between themes.
+- **Local Storage:** Save task information in the browser.
 
+## 🛠️ Tech Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- HTML5
+- CSS3
+- JavaScript
+- Browser Local Storage
+
+## 🎯 Project Objective
+
+To provide a simple and user-friendly platform for organizing tasks, improving productivity, and tracking daily progress.
+
+## 👩‍💻 Developed By
+
+**Bhavadharini M M**
+
+[GitHub](https://github.com/bhavadharini-mm) | [LinkedIn](https://www.linkedin.com/in/bhavadharini-mm-32023a294/) | [Portfolio](https://bhavadharini-portfolio-nine.vercel.app)
+
+---
+
+*Plan better. Stay organized. Be productive.*
